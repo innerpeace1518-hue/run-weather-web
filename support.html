@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>고객지원 - Run Weather</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Noto Sans KR', sans-serif; color: #1a1a1a; background: #f7f8fa; }
+    header { background: linear-gradient(160deg, #1c6ef2, #11998e); color: #fff; text-align: center; padding: 48px 24px 36px; }
+    header h1 { font-size: 26px; font-weight: 700; margin-bottom: 6px; }
+    header p { font-size: 14px; opacity: 0.85; }
+    main { max-width: 480px; margin: 0 auto; padding: 28px 20px 60px; }
+
+    .card { background: #fff; border-radius: 16px; padding: 24px; margin-bottom: 16px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); }
+    .card h2 { font-size: 17px; font-weight: 700; margin-bottom: 16px; color: #1c6ef2; }
+
+    .info-row { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid #f0f0f0; font-size: 15px; }
+    .info-row:last-child { border-bottom: none; }
+    .info-label { color: #888; font-size: 13px; }
+    .info-value { font-weight: 500; }
+    a.email-link { color: #1c6ef2; text-decoration: none; font-weight: 600; }
+
+    .faq-item { margin-bottom: 16px; }
+    .faq-q { font-size: 15px; font-weight: 600; margin-bottom: 6px; color: #1a1a1a; }
+    .faq-q::before { content: "Q. "; color: #1c6ef2; }
+    .faq-a { font-size: 14px; color: #555; line-height: 1.6; padding-left: 20px; }
+
+    footer { text-align: center; padding: 24px; font-size: 13px; color: #999; }
+    footer a { color: #1c6ef2; text-decoration: none; margin: 0 8px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🏃 Run Weather 고객지원</h1>
+    <p>궁금한 점이 있으시면 언제든지 문의해주세요.</p>
+  </header>
+
+  <main>
+
+    <!-- 개발자 정보 -->
+    <div class="card">
+      <h2>개발자 정보</h2>
+      <div class="info-row">
+        <span class="info-label">개발자</span>
+        <span class="info-value">Seungho Song</span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">앱 이름</span>
+        <span class="info-value">Run Weather</span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">문의 이메일</span>
+        <a href="mailto:innerpeace1518@Gmail.com" class="email-link">innerpeace1518@Gmail.com</a>
+      </div>
+    </div>
+
+    <!-- FAQ -->
+    <div class="card">
+      <h2>자주 묻는 질문 (FAQ)</h2>
+
+      <div class="faq-item">
+        <div class="faq-q">날씨 정보가 불러와지지 않아요.</div>
+        <div class="faq-a">위치 권한이 허용되어 있는지 확인해주세요. 설정 → 개인 정보 보호 → 위치 서비스 → Run Weather에서 '앱을 사용하는 동안'을 선택해주세요.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">무음 모드에서도 알림이 오나요?</div>
+        <div class="faq-a">Run Weather는 현재 별도 알림 기능을 제공하지 않습니다. 앱을 실행하면 현재 날씨를 바로 확인하실 수 있습니다.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">미세먼지 등급 기준이 어떻게 되나요?</div>
+        <div class="faq-a">초미세먼지(PM2.5): 좋음 ~15 / 보통 ~35 / 나쁨 ~75 / 매우나쁨 76+<br>미세먼지(PM10): 좋음 ~30 / 보통 ~80 / 나쁨 ~150 / 매우나쁨 151+</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">앱이 배터리를 많이 소모하나요?</div>
+        <div class="faq-a">앱 실행 시에만 위치 정보를 사용하며, 백그라운드에서는 위치를 추적하지 않아 배터리 소모가 최소화됩니다.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">날씨 데이터는 얼마나 자주 업데이트되나요?</div>
+        <div class="faq-a">앱을 열 때마다 최신 날씨 정보를 불러옵니다. 화면을 아래로 당겨 수동으로 새로고침할 수도 있습니다.</div>
+      </div>
+    </div>
+
+    <!-- 문의하기 -->
+    <div class="card">
+      <h2>문의하기</h2>
+      <p style="font-size:14px;color:#555;line-height:1.6;margin-bottom:14px;">FAQ에서 해결되지 않은 문제가 있으시면 이메일로 문의해주세요. 빠른 시일 내에 답변드리겠습니다.</p>
+      <a href="mailto:innerpeace1518@Gmail.com" style="display:block;text-align:center;background:#1c6ef2;color:#fff;font-weight:700;font-size:15px;padding:14px;border-radius:12px;text-decoration:none;">📧 이메일 문의하기</a>
+    </div>
+
+  </main>
+
+  <footer>
+    <a href="marketing.html">앱 소개</a>
+    <a href="privacy.html">개인정보처리방침</a>
+    <p style="margin-top:10px;">© 2024 Seungho Song</p>
+  </footer>
+
+</body>
+</html>
